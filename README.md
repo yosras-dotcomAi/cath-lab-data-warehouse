@@ -2,6 +2,8 @@
 
 > **Note on data:** Everything here is **synthetic**. No real patient, staff or hospital data is used, names are placeholders such as "Operator 01", and costs are invented. The source data also contains problems that were **injected on purpose**, so the data-quality checks have something real to find.
 
+**Live dashboard:** [Open the Streamlit dashboard](https://cath-lab-data-warehouse-lwmqqbfz2ogzgbexk2vpcf.streamlit.app/)
+
 ## The problem
 
 A dashboard built straight on an operational system shows whatever is in it: duplicate patients, procedures that end before they start, codes spelled five ways, records pointing at people who do not exist. This project builds the layer in between: a warehouse that **finds the problems, handles each one in a documented way, proves that nothing was lost, and then answers questions** such as door-to-balloon time and room turnover.
@@ -116,7 +118,7 @@ During development I also broke the SQL on purpose in three ways (an off-by-one 
 
 ## Dashboard
 
-`app.py` is a Streamlit dashboard with six tabs: the pipeline, data quality, the star schema (with the dictionary and sample rows), KPIs, a read-only SQL explorer, and design and limits. It builds the warehouse from the synthetic source data when it starts.
+The [live dashboard](https://cath-lab-data-warehouse-lwmqqbfz2ogzgbexk2vpcf.streamlit.app/) (`app.py`) is a Streamlit dashboard with six tabs: the pipeline, data quality, the star schema (with the dictionary and sample rows), KPIs, a read-only SQL explorer, and design and limits. It builds the warehouse from the synthetic source data when it starts.
 
 ## How to run
 
